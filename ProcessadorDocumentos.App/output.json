@@ -1,0 +1,23 @@
+{
+  "LoteId": "LOTE-001",
+  "TotalDocumentos": 2,
+  "Validos": 1,
+  "Invalidos": 1,
+  "Processados": [
+    {
+      "Id": "DOC-001",
+      "Status": "VALIDO",
+      "Erros": []
+    },
+    {
+      "Id": "DOC-002",
+      "Status": "INVALIDO",
+      "Erros": [
+        "Numero n\u00E3o pode ser vazio.",
+        "Valor deve ser maior que zero.",
+        "CnpjEmitente deve conter exatamente 14 d\u00EDgitos num\u00E9ricos.",
+        "CnpjDestinatario deve conter exatamente 14 d\u00EDgitos num\u00E9ricos."
+      ]
+    }
+  ]
+}
